@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Interior Designer</title>
+</head>
+<body>
+    <h1>Interior Design Generator</h1>
+    <form method="post">
+        <input type="text" name="prompt" placeholder="Describe a room style" required>
+        <button type="submit">Generate</button>
+    </form>
+
+    {% if image_data %}
+        <h2>Generated Image for: "{{ prompt }}"</h2>
+        <img src="data:image/png;base64,{{ image_data }}" alt="Generated output"/>
+    {% endif %}
+</body>
+</html>
